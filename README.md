@@ -10,7 +10,7 @@ Explore the BMW car sales dataset and classify sales categories.
 
 ## Project files
 
-- [assesment2.ipynb](assesment2.ipynb)
+- [bmw_sales_classification.ipynb](bmw_sales_classification.ipynb)
 - [BMW_Car_Sales_Classification.csv](BMW_Car_Sales_Classification.csv)
 
 ## Run the notebook
@@ -27,4 +27,4 @@ python -m pip install jupyter pandas numpy matplotlib seaborn scipy scikit-learn
 
 Then start Jupyter with `jupyter notebook`.
 
-[Open assesment2.ipynb in Google Colab](https://colab.research.google.com/github/kishorevertex/sales-prediction-Classification/blob/main/assesment2.ipynb)
+[Open bmw_sales_classification.ipynb in Google Colab](https://colab.research.google.com/github/kishorevertex/sales-prediction-Classification/blob/main/bmw_sales_classification.ipynb)
